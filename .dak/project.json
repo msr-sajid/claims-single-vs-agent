@@ -1,0 +1,10 @@
+{
+  "dak_schema": 1,
+  "project_id": "91dfa6f2-97b7-447d-82d0-f9d07de4ce71",
+  "name": "claims-single-vs-agent",
+  "slug": "claims-single-vs-agent",
+  "prefix": "CLAI",
+  "created_utc": "2026-11-26T07:41:00Z",
+  "scaffold_kit_version": "4.4.1",
+  "ports": { "frontend": 3100, "backend": 8101, "db": 5432 }
+}
